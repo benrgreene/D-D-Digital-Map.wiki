@@ -1,6 +1,4 @@
-## This is where I'll really track all the hooks and filters for the plugin
-
-### Adding Tile Types
+## Adding Tile Types
 
 Filter name: `brg_add_tile_parts`
 
